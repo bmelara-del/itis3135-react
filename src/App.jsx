@@ -13,6 +13,7 @@ import Documentation from './pages/Documentation';
 import IntroForm from './pages/IntroForm';
 import WebsiteEvaluations from './pages/WebsiteEvaluations';
 import Hobby from './pages/Hobby';
+import Slideshow from './pages/Slideshow';
 
 export default function App() {
   return (
@@ -32,6 +33,7 @@ export default function App() {
         <Route path="/intro-form" element={<IntroForm />} />
         <Route path="/website-evaluations" element={<WebsiteEvaluations />} />
         <Route path="/hobby" element={<Hobby />} />
+        <Route path="/slideshow" element={<Slideshow />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>

@@ -12,6 +12,7 @@ const mainLinks = [
   ['/cards', 'Cards'],
   ['/documentation', 'Documentation'],
   ['/intro-form', 'Intro Form'],
+  ['/slideshow', 'Slideshow'],
 ];
 
 const secondaryLinks = [
